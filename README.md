@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ryan Vandersmith
+# Hi, I'm Ryan Vandersmith.
 
 **R&D software engineer building forecasting, visualization, and analysis tools for meteorology and atmospheric science.**
 
@@ -14,10 +14,10 @@
 
 ## 🧭 Experience
 
-- **DFINITY Foundation** (2022–2026): Motoko tooling, EVM integrations, developer experience, Caffeine.ai
-- **Plexa Technologies** (2017–2022): Full-stack Progressive Web Apps
-- **University of Colorado Boulder** (2018): Rust research visualization
-- **Douglas County School District** (2014–2017): Bus tracking, REST APIs, intern mentorship
+- **DFINITY Foundation** (2022–2026): Motoko tooling, EVM integrations, developer experience, Caffeine Labs.
+- **Plexa Technologies** (2017–2022): Full-stack Progressive Web Apps.
+- **University of Colorado Boulder** (2018): Rust research visualization.
+- **Douglas County School District** (2014–2017): Bus tracking, REST APIs, intern mentorship.
 
 ## 🌦️ Interests and projects
 
@@ -28,10 +28,9 @@
 
 ## ⚙️ Tech
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white)
